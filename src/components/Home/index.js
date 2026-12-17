@@ -35,8 +35,8 @@ class Home extends Component {
   }
 
   renderLoader = () => (
-    <div testid="loader" data-testid="loader">
-      <Loader type="Oval" color="#ffffff" height={50} width={50} />
+    <div testid='loader' data-testid='loader'>
+      <Loader type='Oval' color='#ffffff' height={50} width={50} />
     </div>
   )
 
@@ -44,7 +44,7 @@ class Home extends Component {
     const {teamsData} = this.state
 
     return (
-      <ul className="teams-list">
+      <ul className='teams-list'>
         {teamsData.map(eachTeam => (
           <TeamCard key={eachTeam.id} teamDetails={eachTeam} />
         ))}
@@ -56,15 +56,15 @@ class Home extends Component {
     const {isLoading} = this.state
 
     return (
-      <div className="home-container">
-        <div className="ipl-dashboard-container">
-          <div className="header-container">
+      <div className='home-container'>
+        <div className='ipl-dashboard-container'>
+          <div className='header-container'>
             <img
-              src="https://assets.ccbp.in/frontend/react-js/ipl-logo-img.png"
-              alt="ipl logo"
-              className="ipl-logo"
+              src='https://assets.ccbp.in/frontend/react-js/ipl-logo-img.png'
+              alt='ipl logo'
+              className='ipl-logo'
             />
-            <h1 className="app-heading">IPL Dashboard</h1>
+            <h1 className='app-heading'>IPL Dashboard</h1>
           </div>
 
           {isLoading ? this.renderLoader() : this.renderTeamsList()}
