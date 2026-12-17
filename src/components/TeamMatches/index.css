@@ -1,0 +1,139 @@
+/* Write your CSS here */
+.team-matches-container {
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+
+.team-banner {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.back-button {
+  background-color: #ffffff;
+  color: #1e293b;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 22px;
+  font-size: 16px;
+  font-family: 'Bree Serif';
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background-color: #e2e8f0;
+}
+
+.statistics-container {
+  background-color: #0f172a;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.statistics-heading {
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.statistics-chart {
+  width: 100%;
+  height: 300px;
+}
+
+.statistics-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.statistics-item {
+  color: #ffffff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.statistics-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.recent-matches-heading {
+  color: #ffffff;
+  font-size: 22px;
+  margin-top: 25px;
+}
+
+.recent-matches-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.rcb {
+  background-image: linear-gradient(#a4261d, #1e293b);
+}
+
+.kkr {
+  background-image: linear-gradient(#5755a7, #1e293b);
+}
+
+.kxp {
+  background-image: linear-gradient(#d91c1f, #1e293b);
+}
+
+.csk {
+  background-image: linear-gradient(#f7db00, #1e293b);
+}
+
+.rr {
+  background-image: linear-gradient(#da237b, #1e293b);
+}
+
+.mi {
+  background-image: linear-gradient(#13418b, #1e293b);
+}
+
+.sh {
+  background-image: linear-gradient(#f26d22, #1e293b);
+}
+
+.dc {
+  background-image: linear-gradient(#4f5db0, #1e293b);
+}
+
+@media screen and (min-width: 768px) {
+  .team-matches-container {
+    padding: 40px;
+  }
+
+  .team-banner {
+    margin-bottom: 30px;
+  }
+
+  .statistics-container {
+    padding: 30px;
+  }
+
+  .statistics-heading {
+    font-size: 30px;
+  }
+}

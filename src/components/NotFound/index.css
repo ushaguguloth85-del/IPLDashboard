@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.not-found-container {
+  min-height: 100vh;
+  background-color: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Bree Serif';
+}
+
+.not-found-heading {
+  color: #ffffff;
+  font-size: 32px;
+}
+
+@media screen and (min-width: 768px) {
+  .not-found-heading {
+    font-size: 48px;
+  }
+}

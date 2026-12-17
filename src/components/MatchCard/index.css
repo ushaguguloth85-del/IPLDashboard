@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.match-card {
+  background-color: #0f172a;
+  border-radius: 10px;
+  width: 48%;
+  margin: 1%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.match-logo {
+  width: 80px;
+  height: 80px;
+}
+
+.competing-team {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.match-result {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.won-status {
+  color: #18ed66;
+  font-size: 18px;
+}
+
+.lost-status {
+  color: #e31a1a;
+  font-size: 18px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-card {
+    width: 23%;
+  }
+}
